@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kevin Trazie | IT Officer & Developer</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background decorative elements -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <nav class="navbar">
+        <div class="logo">KTL.</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h2 class="greeting">Hello, I'm</h2>
+            <h1 class="name">Kevin Trazie <span class="highlight">Librero</span></h1>
+            <p class="role">Second Year Student & Web Developer</p>
+            <p class="bio">Building modern, aesthetic, and functional web applications.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <!-- You can replace this with your own photo later -->
+            <img src="assets/Librero.jpg" alt="Kevin Trazie Librero" class="profile-img">
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <h2 class="section-title">About <span class="highlight">Me</span></h2>
+        <div class="about-container">
+            <div class="about-text glass-card">
+                <p>
+                    I am a Second Year Student from Western Mindanao State University — Bachelor of Science in Computer Science. 
+                    I have a passion for creating impactful software solutions and engaging user interfaces.
+                </p>
+                <p>
+                    Recently, I completed my internship at the Zamboanga City Special Economic Zone Authority and Freeport (ZAMBOECOZONE) under the MIS Division, where I contributed significantly to the development of a biometric fingerprint attendance system.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="section-title">My <span class="highlight">Projects</span></h2>
+        <div class="projects-grid">
+            
+            <!-- Project 1: ECOZONE -->
+            <div class="project-card glass-card">
+                <div class="project-img-wrapper">
+                    <img src="assets/screen_main.png" alt="ECOZONE System Interface" onerror="this.parentElement.style.display='none'">
+                </div>
+                <div class="project-info">
+                    <h3>ECOZONE Fingerprint System</h3>
+                    <p>A C++ & U.are.U 4500 SDK biometric attendance system integrated with a web interface. Built during my internship at ZAMBOECOZONE.</p>
+                    <div class="project-tags">
+                        <span>C++</span>
+                        <span>Biometrics</span>
+                        <span>HTML/CSS</span>
+                    </div>
+                    <!-- This links to your group portfolio -->
+                    <a href="https://mikola-codes.github.io/ECO-Portfolio/" target="_blank" class="btn btn-primary btn-sm">View Group Portfolio</a>
+                </div>
+            </div>
+
+            <!-- Project 2: Ticket Management System -->
+            <div class="project-card glass-card">
+                <div class="project-img-wrapper">
+                    <img src="assets/ticket_system.png" alt="Ticket Management System" onerror="this.parentElement.style.display='none'">
+                </div>
+                <div class="project-info">
+                    <h3>Ticket Management System</h3>
+                    <p>A collaborative system designed to manage, track, and streamline customer support tickets efficiently.</p>
+                    <div class="project-tags">
+                        <span>Web Development</span>
+                        <span>Team Project</span>
+                        <span>System Design</span>
+                    </div>
+                    <a href="https://github.com/Asddfass/TEAM-6-TICKET-MANAGEMENT-SYSTEM" target="_blank" class="btn btn-secondary btn-sm">View Repository</a>
+                </div>
+            </div>
+
+            <!-- Project 3: Thesis Project -->
+            <div class="project-card glass-card">
+                <div class="project-img-wrapper">
+                    <img src="assets/thesis.png" alt="Thesis Project" onerror="this.parentElement.style.display='none'">
+                </div>
+                <div class="project-info">
+                    <h3>Academic Thesis</h3>
+                    <p>My final academic thesis project, involving advanced research, data analysis, and software implementation.</p>
+                    <div class="project-tags">
+                        <span>Machine Learning</span>
+                        <span>Python</span>
+                        <span>Django</span>
+                    </div>
+                    <a href="https://github.com/KevinElton/Thesis" target="_blank" class="btn btn-secondary btn-sm">View Repository</a>
+                </div>
+            </div>
+            
+            <!-- Project 4: Pokedex -->
+            <div class="project-card glass-card">
+                <div class="project-img-wrapper">
+                    <img src="assets/pokedex.png" alt="Pokedex Application" onerror="this.parentElement.style.display='none'">
+                </div>
+                <div class="project-info">
+                    <h3>Pokedex</h3>
+                    <p>A fun and visually appealing Pokedex application built from scratch to display Pokemon data and stats.</p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Frontend</span>
+                    </div>
+                    <div style="display: flex; gap: 10px; margin-top: auto;">
+                        <a href="https://github.com/KevinElton/pokedex" target="_blank" class="btn btn-secondary btn-sm">View Repository</a>
+                        <a href="./pokedex/index.html" target="_blank" class="btn btn-primary btn-sm">Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <h2 class="section-title">Technical <span class="highlight">Skills</span></h2>
+        <div class="skills-container glass-card">
+            <div class="skill-group">
+                <h3>Frontend</h3>
+                <div class="skill-tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>Responsive Design</span>
+                </div>
+            </div>
+            <div class="skill-group">
+                <h3>Backend & Systems</h3>
+                <div class="skill-tags">
+                    <span>C++</span>
+                    <span>Python</span>
+                    <span>Django</span>
+                </div>
+            </div>
+            <div class="skill-group">
+                <h3>Other Concepts</h3>
+                <div class="skill-tags">
+                    <span>Cryptographic Hashing</span>
+                    <span>Data Privacy</span>
+                    <span>Biometric SDK</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer glass-card">
+        <h2>Let's <span class="highlight">Connect</span></h2>
+        <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.</p>
+        <div class="social-links" style="display: flex; gap: 15px; justify-content: center; margin-top: 20px; flex-wrap: wrap;">
+            <a href="mailto:standin.kevin30@gmail.com" class="btn btn-primary">Email Me</a>
+            <a href="https://github.com/KevinElton" target="_blank" class="btn btn-secondary">GitHub</a>
+            <a href="https://linkedin.com/" target="_blank" class="btn btn-secondary">LinkedIn</a>
+            <a href="https://facebook.com/" target="_blank" class="btn btn-secondary">Facebook</a>
+        </div>
+        <p class="copyright">© 2026 Kevin Trazie Librero. Built with HTML, CSS & JS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
